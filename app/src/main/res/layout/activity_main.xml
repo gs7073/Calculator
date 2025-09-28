@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/et"
+        android:layout_width="221dp"
+        android:layout_height="60dp"
+        android:ems="10"
+        android:inputType="number"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="95dp"
+        tools:layout_editor_absoluteY="55dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/add"
+            android:layout_width="76dp"
+            android:layout_height="67dp"
+            android:text="+"
+            tools:layout_editor_absoluteX="63dp"
+            tools:layout_editor_absoluteY="151dp" />
+
+
+        <Button
+            android:id="@+id/sub"
+            android:layout_width="72dp"
+            android:layout_height="67dp"
+            android:text="-"
+            tools:layout_editor_absoluteX="142dp"
+            tools:layout_editor_absoluteY="151dp" />
+
+
+        <Button
+            android:id="@+id/mul"
+            android:layout_width="69dp"
+            android:layout_height="67dp"
+            android:text="*"
+            tools:layout_editor_absoluteX="225dp"
+            tools:layout_editor_absoluteY="151dp" />
+
+
+        <Button
+            android:id="@+id/div"
+            android:layout_width="66dp"
+            android:layout_height="67dp"
+            android:text="/"
+            tools:layout_editor_absoluteX="304dp"
+            tools:layout_editor_absoluteY="151dp" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/ac"
+        android:layout_width="247dp"
+        android:layout_height="68dp"
+        android:text="A/C" />
+
+    <Button
+        android:id="@+id/equ"
+        android:layout_width="249dp"
+        android:layout_height="75dp"
+        android:text="=" />
+
+    <Button
+        android:id="@+id/crd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Credits" />
+
+</LinearLayout>
